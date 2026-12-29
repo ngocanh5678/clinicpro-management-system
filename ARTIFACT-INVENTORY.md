@@ -1,19 +1,19 @@
 # Artifact inventory
 
-All 23 diagrams were recovered as individual PNGs from the images embedded in the earlier academic SRS/SDS, matched against the 15 uploaded image sheets. Their original content and dimensions are preserved. The repository includes the latest SRS and SDS PDFs supplied by the portfolio owner; the diagram images remain unchanged from the earlier academic files.
+The academic portfolio contains 23 individual diagrams. The five use case PNG previews were regenerated at higher resolution from the recovered editable Draw.io file using an XML-based renderer; minor visual differences may occur. The other 18 diagrams were recovered as individual PNGs from the earlier academic SRS/SDS and remain unchanged. The team SRS and SDS PDFs are preserved.
 
 The portfolio owner confirmed that the names in the earlier drafts indicated presentation assignments, not diagram authorship. The listed diagrams represent her individual contributions to the team project.
 
-Some diagrams are screenshot-based with small labels and the original grid. Editable Draw.io sources were not supplied. The PDF files represent the latest team documents, not individual work.
+The [editable Draw.io source](my-contributions/use-case-diagrams/clinicpro-use-case-diagrams.drawio) contains all five use case diagrams in one file. The other diagrams remain image-based. The PDF files represent the latest team documents, not individual work.
 
 | Artifact | Source section (original draft) | PNG resolution | Supplied image |
 | --- | --- | --- | --- |
 | [ClinicPro context diagram](my-contributions/context-diagram/clinicpro-context-diagram.png) | SRS §1.1 | 1017 × 700 | image(9).webp |
-| [System overview](my-contributions/use-case-diagrams/01-system-overview.png) | SRS §1.3.2.1 | 837 × 622 | image(10).webp |
-| [User and appointment management](my-contributions/use-case-diagrams/02-user-and-appointment-management.png) | SRS §1.3.2.2 | 853 × 441 | image(20261228-081506).webp |
-| [Patient reception and clinical examination](my-contributions/use-case-diagrams/03-patient-reception-and-clinical-examination.png) | SRS §1.3.2.3 | 859 × 624 | image(20261228-081515).webp |
-| [Laboratory, prescription and pharmacy management](my-contributions/use-case-diagrams/04-laboratory-prescription-and-pharmacy-management.png) | SRS §1.3.2.4 | 691 × 501 | image(20261228-081527).webp |
-| [Billing and system administration](my-contributions/use-case-diagrams/05-billing-and-system-administration.png) | SRS §1.3.2.5 | 1075 × 531 | image(20261228-081535).webp |
+| [System overview](my-contributions/use-case-diagrams/01-system-overview.png) | SRS §1.3.2.1 | 1996 × 1524 | Recovered Draw.io source |
+| [User and appointment management](my-contributions/use-case-diagrams/02-user-and-appointment-management.png) | SRS §1.3.2.2 | 1750 × 836 | Recovered Draw.io source |
+| [Patient reception and clinical examination](my-contributions/use-case-diagrams/03-patient-reception-and-clinical-examination.png) | SRS §1.3.2.3 | 1617 × 1236 | Recovered Draw.io source |
+| [Laboratory, prescription and pharmacy management](my-contributions/use-case-diagrams/04-laboratory-prescription-and-pharmacy-management.png) | SRS §1.3.2.4 | 1926 × 1216 | Recovered Draw.io source |
+| [Billing and system administration](my-contributions/use-case-diagrams/05-billing-and-system-administration.png) | SRS §1.3.2.5 | 2835 × 1196 | Recovered Draw.io source |
 | [SD01 — Patient registration](my-contributions/sequence-diagrams/sd01-patient-registration.png) | SDS §3.1.2 | 1088 × 1471 | UC01.drawio.webp |
 | [SD02 — Patient login](my-contributions/sequence-diagrams/sd02-patient-login.png) | SDS §3.2.2 | 1088 × 1058 | UC01.drawio.webp |
 | [SD03 — Staff login](my-contributions/sequence-diagrams/sd03-staff-login.png) | SDS §3.2.2 | 1088 × 982 | UC01.drawio.webp |

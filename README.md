@@ -52,6 +52,8 @@ The workflow illustrates handoffs and decisions across patient, cashier, and sup
 - [Laboratory, prescription and pharmacy management](my-contributions/use-case-diagrams/04-laboratory-prescription-and-pharmacy-management.png)
 - [Billing and system administration](my-contributions/use-case-diagrams/05-billing-and-system-administration.png)
 
+**Editable source:** [All five use case diagrams (.drawio)](my-contributions/use-case-diagrams/clinicpro-use-case-diagrams.drawio).
+
 ### Business process diagrams
 - [Billing, payment and e-invoice issuance](my-contributions/business-process-diagrams/billing-payment-and-e-invoice-issuance.png)
 - [Patient examination and EMR diagnosis](my-contributions/business-process-diagrams/patient-examination-and-emr-diagnosis.png)
@@ -97,6 +99,6 @@ The following are the latest academic team documents supplied for this portfolio
 
 ## Project limitations
 
-This is an academic analysis and design project. The original artifacts are preserved without technical or business-logic revisions. Some diagrams remain screenshot-based and editable Draw.io source files were not available in the supplied resources. Existing inconsistencies and draft placeholders in the shared documents have not been corrected.
+This is an academic analysis and design project. The original artifacts are preserved without technical or business-logic revisions. The original editable Draw.io source for the five use case diagrams is included. Their PNG previews were rendered from the recovered XML; visual details such as text wrapping and connector routing may differ slightly from the original Draw.io display. Other diagrams remain image-based because their editable sources were not supplied. Existing inconsistencies and draft placeholders in the shared documents have not been corrected.
 
 **Sharing:** This package is intended for private review first. The team documents and diagrams may contain information that should not be public. Obtain permission from the relevant contributors and review the documents and images for personal or confidential data before changing repository visibility to public. No open-source license or permission to redistribute team material is asserted.
